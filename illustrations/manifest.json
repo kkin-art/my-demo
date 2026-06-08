@@ -1,0 +1,36 @@
+{
+  "article_title": "智能文章生成器文案",
+  "model": "gemini-3-pro-image-preview",
+  "size": "16:9",
+  "resolution": "1K",
+  "dry_run": false,
+  "images": [
+    {
+      "position": "front",
+      "filename": "01-front.png",
+      "summary": "内容创作者面对空白文档构思文章，身边散落主题、读者和关键词便签，表现写作起点与创作压力。",
+      "task_id": "task_01KTH4Y2V1ZAZ43368NPBTBPB3",
+      "status": "completed",
+      "path": "C:\\Users\\86195\\Desktop\\文章文案生成器\\illustrations\\01-front.png",
+      "source_url": "https://upload.apib.ai/f/image/9998219160425775-da8b3b4e-b31a-4907-b224-6e2adfb8de92-image_task_01KTH4YS648KPYTWDWBCP5JXX5_0.jpg"
+    },
+    {
+      "position": "middle",
+      "filename": "02-middle.png",
+      "summary": "创作者设置主题、读者和风格，智能工具将零散信息整理为清晰的标题、大纲与正文结构。",
+      "task_id": "task_01KTH4Y43FC7GZNAR9W9Z51FXP",
+      "status": "completed",
+      "path": "C:\\Users\\86195\\Desktop\\文章文案生成器\\illustrations\\02-middle.png",
+      "source_url": "https://upload.apib.ai/f/image/9998219160424546-1a637078-66d3-46a7-a17a-54edd52d8263-image_task_01KTH4YTN774PE3C0VPCT9G16P_0.jpg"
+    },
+    {
+      "position": "end",
+      "filename": "03-end.png",
+      "summary": "文章完成后被检查、编辑并发布到多个内容平台，创作者轻松收获完整成稿。",
+      "task_id": "task_01KTH4Y57466D8JG2ECXGHPJ3J",
+      "status": "completed",
+      "path": "C:\\Users\\86195\\Desktop\\文章文案生成器\\illustrations\\03-end.png",
+      "source_url": "https://upload.apib.ai/f/image/9998219160425463-a04e5dcf-3452-4dfe-959d-46bcb71fac05-image_task_01KTH4YS15P2BCHKV10582CQJQ_0.jpg"
+    }
+  ]
+}
